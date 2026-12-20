@@ -4853,7 +4853,7 @@ html {
             position: absolute;
             inset: 0;
             background-size: 36px 36px;
-            background-image: 
+            background-image:
                 linear-gradient(to right, rgba(226, 232, 240, 0.45) 1px, transparent 1px),
                 linear-gradient(to bottom, rgba(226, 232, 240, 0.45) 1px, transparent 1px);
             mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 60%, transparent 100%);
@@ -5000,8 +5000,8 @@ html {
             border-radius: 50%;
             pointer-events: none;
             z-index: 1;
-            transition: transform 0.65s cubic-bezier(0.2, 0.9, 0.25, 1), 
-                        background 0.5s ease, 
+            transition: transform 0.65s cubic-bezier(0.2, 0.9, 0.25, 1),
+                        background 0.5s ease,
                         opacity 0.5s ease;
             transform-origin: center center;
         }
@@ -5548,6 +5548,22 @@ html {
                 grid-template-columns: 1fr;
             }
         }
+
+        /* Rigor AI — emerald theme */
+        .pf-projects .rigor {
+            --rigor-primary: #059669;
+            --rigor-gradient: linear-gradient(135deg, #059669, #0d9488, #0891b2);
+            --rigor-ring: rgba(5, 150, 105, 0.22);
+        }
+        .pf-projects .rigor:hover { box-shadow: 0 28px 60px -15px rgba(5,150,105,.18), 0 0 0 1px rgba(5,150,105,.25); }
+        .pf-projects .rigor .card-top-accent { background: var(--rigor-gradient); }
+        .pf-projects .rigor .corner-circle-primary { background: radial-gradient(circle at 40% 40%, rgba(5,150,105,.14), rgba(5,150,105,.04) 70%, transparent 100%); }
+        .pf-projects .rigor .corner-circle-ring { border: 1.5px dashed var(--rigor-ring); }
+        .pf-projects .rigor .corner-circle-secondary { background: radial-gradient(circle, rgba(8,145,178,.09), transparent 70%); }
+        .pf-projects .rigor .project-icon-badge { background: #ecfdf5; color: #059669; border: 1px solid #a7f3d0; }
+        .pf-projects .rigor .project-role-title, .pf-projects .rigor .card-cta-btn { color: #059669; }
+        .pf-projects .rigor .check-bullet { background: #d1fae5; color: #059669; }
+        .pf-projects .rigor .tool-dot-indicator { background: #059669; }
     
 /* ===================== CASES (07-cases.html) ===================== */
 
@@ -5667,7 +5683,6 @@ html {
  line-height: 1.05;
  letter-spacing: -2px;
  margin-bottom: 18px;
-font-weight:800;
 }
 
 .pf-cases .case-header h2 .gradient-text {
@@ -6236,6 +6251,13 @@ font-weight:800;
  gap: 8px;
 }
 
+.pf-cases .mitre-note {
+ margin-top: 10px;
+ color: var(--muted);
+ font-size: 12px;
+ line-height: 1.6;
+}
+
 .pf-cases .mitre-item {
  padding: 8px 12px;
  border-radius: 8px;
@@ -6442,7 +6464,6 @@ font-weight:800;
     line-height: 1.05;
     letter-spacing: -2px;
     margin-bottom: 18px;
-	font-weight:800;
 }
 
 .pf-certs .cert-gradient {
@@ -7187,7 +7208,6 @@ html {
     letter-spacing: -2px;
 
     margin-bottom: 18px;
-	font-weight:800;
 }
 
 .pf-contact .contact-gradient {
@@ -11287,7 +11307,7 @@ html {
         <div class="ambient-grid"></div>
 
         <div class="section-wrap">
-            
+
             <!-- Section Header -->
             <div class="section-header">
                 <div class="badge-pill">
@@ -11310,7 +11330,7 @@ html {
                 =============================================== -->
                 <article class="project-card ascend" data-project="ascend" tabindex="0">
                     <div class="card-top-accent"></div>
-                    
+
                     <!-- Decorative Corner Expanding Circles -->
                     <div class="corner-circle-primary"></div>
                     <div class="corner-circle-ring"></div>
@@ -11410,7 +11430,7 @@ html {
                 =============================================== -->
                 <article class="project-card kivu" data-project="kivu" tabindex="0">
                     <div class="card-top-accent"></div>
-                    
+
                     <!-- Decorative Corner Expanding Circles -->
                     <div class="corner-circle-primary"></div>
                     <div class="corner-circle-ring"></div>
@@ -11489,6 +11509,52 @@ html {
                     </div>
                 </article>
 
+                <!-- PROJECT 3: RIGOR AI -->
+                <article class="project-card rigor" data-project="rigor" tabindex="0">
+                    <div class="card-top-accent"></div>
+                    <div class="corner-circle-primary"></div>
+                    <div class="corner-circle-ring"></div>
+                    <div class="corner-circle-secondary"></div>
+                    <div class="card-content-layer">
+                        <div class="card-header-flex">
+                            <div class="project-avatar-box">
+                                <div class="project-icon-badge">RA</div>
+                                <div>
+                                    <span class="project-domain-tag">Endpoint Security Administration</span>
+                                    <div class="project-role-title">Rigor AI</div>
+                                </div>
+                            </div>
+                            <span class="card-numeric-id">03</span>
+                        </div>
+                        <h3 class="project-name">Security Monitoring and Administration</h3>
+                        <p class="project-summary">
+                            Ongoing endpoint security administration focused on host inventory hygiene, sensor updates and prevention policy management.
+                        </p>
+                        <div class="deliverables-box">
+                            <div class="deliverables-title"><span>Project Focus</span></div>
+                            <ul class="deliverables-list">
+                                <li class="deliverables-item"><span class="check-bullet">✓</span><span>Handle duplicate hosts and review duplicate endpoint records.</span></li>
+                                <li class="deliverables-item"><span class="check-bullet">✓</span><span>Identify and manage inactive hosts.</span></li>
+                                <li class="deliverables-item"><span class="check-bullet">✓</span><span>Configure and manage sensor update policies.</span></li>
+                                <li class="deliverables-item"><span class="check-bullet">✓</span><span>Review and manage prevention policies.</span></li>
+                            </ul>
+                        </div>
+                        <div class="tools-header-line">
+                            <span>Focus Areas</span>
+                            <span class="tools-counter-badge">4 Focus Areas</span>
+                        </div>
+                        <div class="tools-collection">
+                            <span class="tool-badge" data-tool="Host Management"><span class="tool-dot-indicator"></span> Host Management</span>
+                            <span class="tool-badge" data-tool="Sensor Update Policy"><span class="tool-dot-indicator"></span> Sensor Update Policy</span>
+                            <span class="tool-badge" data-tool="Prevention Policy"><span class="tool-dot-indicator"></span> Prevention Policy</span>
+                        </div>
+                        <div class="card-bottom-bar">
+                            <div class="live-status"><span class="status-dot-active"></span> Ongoing Experience</div>
+                            <button class="card-cta-btn" type="button">View Architecture <span>→</span></button>
+                        </div>
+                    </div>
+                </article>
+
             </div>
 
             <!-- Key Global Metrics Overview -->
@@ -11498,16 +11564,16 @@ html {
                     <div class="metric-description">Integrated Security Platforms</div>
                 </div>
                 <div class="metric-card">
-                    <div class="metric-digit" data-count="2">0</div>
+                    <div class="metric-digit" data-count="3">0</div>
                     <div class="metric-description">Enterprise Engagements</div>
                 </div>
                 <div class="metric-card">
                     <div class="metric-digit" data-count="24">0</div>
-                    <div class="metric-description">7 Active Monitoring Scope</div>
+                    <div class="metric-description">Active Monitoring Scope</div>
                 </div>
                 <div class="metric-card">
                     <div class="metric-digit" data-count="100">0</div>
-                    <div class="metric-description">% Telemetry Coverage Aim</div>
+                    <div class="metric-description">Telemetry Coverage Aim</div>
                 </div>
             </div>
 
@@ -11525,7 +11591,7 @@ html {
                     <h4 class="modal-title" id="projects-modalTitle"></h4>
                 </div>
             </div>
-            
+
             <p class="modal-narrative" id="projects-modalDescription"></p>
 
             <div class="deep-dive-title">Technical Deep Dive & Tool Usage</div>
@@ -11947,6 +12013,70 @@ html {
  </div>
  </article>
 
+ <!-- CASE 07: Settra Ransomware -->
+ <article
+ class="case-card reveal"
+ data-category="ransomware"
+ data-severity="3"
+ data-name="Settra Ransomware Investigation"
+ data-index="7"
+ data-case="settra"
+ style="--accent:#dc2626;"
+ >
+ <div class="case-top">
+  <div class="case-icon">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path><path d="M12 15v3"></path></svg>
+  </div>
+  <div class="case-id">CASE-007</div>
+ </div>
+ <div class="severity high"><i></i> HIGH PRIORITY</div>
+ <h3>Settra Ransomware Investigation</h3>
+ <p class="case-description">Endpoint investigation and containment of Settra ransomware-related activity, including validation of affected assets and coordination of a trusted recovery path.</p>
+ <div class="case-tags">
+  <span class="case-tag">Ransomware</span><span class="case-tag">EDR</span><span class="case-tag">Containment</span><span class="case-tag">Recovery Validation</span>
+ </div>
+ <div class="attack-chain"><div class="chain-node">01</div><div class="chain-line"></div><div class="chain-node">02</div><div class="chain-line"></div><div class="chain-node">03</div><div class="chain-line"></div><div class="chain-node">04</div></div>
+ <div class="card-actions">
+  <div class="view-case">View Investigation<span>→</span></div>
+  <button class="download-report" data-report-url="" aria-label="Download Case Study Report">
+   Download Report
+   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+  </button>
+ </div>
+ </article>
+
+ <!-- CASE 08: NemesIIS Vulnerability -->
+ <article
+ class="case-card reveal"
+ data-category="infrastructure"
+ data-severity="2"
+ data-name="NemesIIS Vulnerability Investigation"
+ data-index="8"
+ data-case="nemesiis"
+ style="--accent:#0891b2;"
+ >
+ <div class="case-top">
+  <div class="case-icon">
+   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 8h8M8 12h5M8 16h8"></path><path d="M18 11v4M18 18h.01"></path></svg>
+  </div>
+  <div class="case-id">CASE-008</div>
+ </div>
+ <div class="severity medium"><i></i> PATCH VALIDATION</div>
+ <h3>NemesIIS Vulnerability Investigation</h3>
+ <p class="case-description">Security review of an internet-facing Microsoft IIS server following the NemesIIS vulnerability advisory, with post-patch validation and monitoring for suspicious IIS worker-process activity.</p>
+ <div class="case-tags">
+  <span class="case-tag">Microsoft IIS</span><span class="case-tag">Vulnerability</span><span class="case-tag">w3wp.exe</span><span class="case-tag">Threat Monitoring</span>
+ </div>
+ <div class="attack-chain"><div class="chain-node">01</div><div class="chain-line"></div><div class="chain-node">02</div><div class="chain-line"></div><div class="chain-node">03</div><div class="chain-line"></div><div class="chain-node">04</div></div>
+ <div class="card-actions">
+  <div class="view-case">View Investigation<span>→</span></div>
+  <button class="download-report" data-report-url="" aria-label="Download Case Study Report">
+   Download Report
+   <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+  </button>
+ </div>
+ </article>
+
  </div>
 
 </section>
@@ -11981,12 +12111,7 @@ html {
  <!-- Investigation Flow -->
  <div class="modal-section">
  <h4>Investigation Process</h4>
- <div class="investigation">
- <div class="investigation-step"><div class="step-number">01</div><strong>Alert Triage</strong><span>Validate alert context, severity and affected asset.</span></div>
- <div class="investigation-step"><div class="step-number">02</div><strong>Evidence</strong><span>Review process, user, network and endpoint telemetry.</span></div>
- <div class="investigation-step"><div class="step-number">03</div><strong>Hunting</strong><span>Search for related indicators across the environment.</span></div>
- <div class="investigation-step"><div class="step-number">04</div><strong>Response</strong><span>Contain, remediate and document the investigation.</span></div>
- </div>
+ <div class="investigation" id="investigationProcess"></div>
  </div>
 
 
@@ -11994,6 +12119,7 @@ html {
  <div class="modal-section">
  <h4>MITRE ATT&CK Techniques</h4>
  <div class="mitre-list" id="mitreList"></div>
+ <p id="mitreNote" class="mitre-note" hidden></p>
  </div>
 
 
@@ -14956,6 +15082,19 @@ const document = __pfScopedDocument("projects", {"modalLogo":"projects-modalLogo
                     "Leveraged Lumu network compromise telemetry to identify malicious C2 handshakes, DNS tunneling, and suspicious beaconing.",
                     "Synthesized findings into actionable remediation guidance for clients to harden attack surfaces."
                 ]
+            },
+            rigor: {
+                title: "Rigor AI",
+                sub: "Endpoint Security Administration",
+                icon: "RA",
+                theme: "rigor",
+                description: "Ongoing security monitoring and administration focused on duplicate and inactive hosts, sensor update policies and prevention policies.",
+                timeline: [
+                    "Handle duplicate hosts and review duplicate endpoint records.",
+                    "Identify and manage inactive hosts.",
+                    "Configure and manage sensor update policies.",
+                    "Review and manage prevention policies."
+                ]
             }
         };
 
@@ -14981,6 +15120,10 @@ const document = __pfScopedDocument("projects", {"modalLogo":"projects-modalLogo
                 modalLogo.style.background = '#f0f9ff';
                 modalLogo.style.color = '#0284c7';
                 modalLogo.style.border = '1px solid #bae6fd';
+            } else if (data.theme === 'rigor') {
+                modalLogo.style.background = '#ecfdf5';
+                modalLogo.style.color = '#059669';
+                modalLogo.style.border = '1px solid #a7f3d0';
             } else {
                 modalLogo.style.background = '#faf5ff';
                 modalLogo.style.color = '#7c3aed';
@@ -14989,7 +15132,7 @@ const document = __pfScopedDocument("projects", {"modalLogo":"projects-modalLogo
 
             modalTimeline.innerHTML = data.timeline.map((item, idx) => `
                 <li class="timeline-step">
-                    <span class="step-index-pill" style="color: ${data.theme === 'ascend' ? '#0284c7' : '#7c3aed'}">0${idx + 1}</span>
+                    <span class="step-index-pill" style="color: ${data.theme === 'ascend' ? '#0284c7' : data.theme === 'rigor' ? '#059669' : '#7c3aed'}">0${idx + 1}</span>
                     <span>${item}</span>
                 </li>
             `).join('');
@@ -15050,7 +15193,7 @@ const document = __pfScopedDocument("projects", {"modalLogo":"projects-modalLogo
                     function update(now) {
                         const progress = Math.min((now - start) / duration, 1);
                         current = Math.floor(progress * target);
-                        
+
                         if (target === 24) {
                             digit.textContent = current + "/7";
                         } else if (target === 100) {
@@ -15154,6 +15297,42 @@ const caseData = {
  overview: "The investigation analyzed a security incident involving an external-facing FTP server. Analysis included reviewing authentication logs for brute-force patterns, identifying unauthorized file uploads/downloads, and tracing the creation of staging directories used for data exfiltration.",
  mitre: ["T1110 Brute Force", "T1133 External Remote Services", "T1048 Exfiltration Over Alternative Protocol", "T1074 Data Staged"],
  outcome: "The activity was evaluated to block the malicious source IPs, reset compromised FTP credentials, and audit the server for any residual backdoors or staged exfiltration archives."
+ },
+
+ settra: {
+  title: "Settra Ransomware Investigation",
+  subtitle: "Endpoint Detection, Containment & Recovery Validation",
+  icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path><path d="M12 15v3"></path></svg>',
+  color: "#dc2626",
+  bg: "#fef2f2",
+  overview: "The investigation focused on Settra ransomware-related endpoint activity. The response included reviewing the affected endpoint and its security telemetry, validating containment actions, and accounting for IT23AL1 as an approved recovery device so that legitimate recovery work could continue without weakening the containment boundary.",
+  process: [
+   ["Alert Triage", "Validate the ransomware alert, affected endpoint and reported activity."],
+   ["Endpoint Review", "Examine available process, file and detection telemetry for related activity."],
+   ["Containment Check", "Review isolation and protection status; verify the approved recovery exception for IT23AL1."],
+   ["Recovery Validation", "Confirm the recovery workflow remains controlled and document outstanding monitoring actions."]
+  ],
+  mitre: ["T1486 Data Encrypted for Impact", "T1490 Inhibit System Recovery"],
+  mitreNote: "These techniques describe ransomware behaviors relevant to the investigation; their presence should be confirmed against the underlying endpoint telemetry before being treated as observed activity.",
+  outcome: "The investigation documented the containment approach and the approved recovery-device exception for IT23AL1. Recovery activity could be coordinated while maintaining endpoint monitoring. This summary does not claim that every mapped ransomware technique was observed."
+ },
+
+ nemesiis: {
+  title: "NemesIIS Vulnerability Investigation",
+  subtitle: "Microsoft IIS Vulnerability & Post-Patch Monitoring",
+  icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M8 8h8M8 12h5M8 16h8"></path><path d="M18 11v4M18 18h.01"></path></svg>',
+  color: "#0891b2",
+  bg: "#ecfeff",
+  overview: "The case covered the NemesIIS vulnerability advisory affecting Microsoft IIS environments, with investigation activity associated with the internet-facing DISTRICT01 server. The review considered the reported exposure, the customer's patch and reboot, and post-remediation monitoring of the IIS worker process (w3wp.exe).",
+  process: [
+   ["Exposure Review", "Identify the affected IIS server and assess its internet-facing role and advisory relevance."],
+   ["Remediation Check", "Confirm the customer-reported Microsoft security update and server reboot."],
+   ["Process Monitoring", "Review CrowdStrike telemetry for w3wp.exe and unusual child-process behavior."],
+   ["Post-Patch Validation", "Continue monitoring and document whether suspicious activity appears in the reviewed telemetry."]
+  ],
+  mitre: ["T1190 Exploit Public-Facing Application", "T1505.004 IIS Components"],
+  mitreNote: "Contextual ATT&CK mapping for exploitation of an exposed web application and potential IIS component abuse. These are investigation considerations, not confirmation that either technique occurred on DISTRICT01.",
+  outcome: "The customer applied the Microsoft patch and rebooted the IIS server. CrowdStrike monitoring focused on w3wp.exe child-process activity, and no suspicious detections were observed in the telemetry reviewed after remediation. Continued monitoring remains appropriate."
  }
 
 };
@@ -15223,6 +15402,15 @@ const modalOverview = document.getElementById("modalOverview");
 const modalIcon = document.getElementById("modalIcon");
 const modalOutcome = document.getElementById("modalOutcome");
 const mitreList = document.getElementById("mitreList");
+const investigationProcess = document.getElementById("investigationProcess");
+const mitreNote = document.getElementById("mitreNote");
+
+const defaultProcess = [
+ ["Alert Triage", "Validate alert context, severity and affected asset."],
+ ["Evidence", "Review process, user, network and endpoint telemetry."],
+ ["Hunting", "Search for related indicators across the environment."],
+ ["Response", "Contain, remediate and document the investigation."]
+];
 
 caseCards.forEach(card => {
  card.addEventListener("click", () => {
@@ -15235,6 +15423,25 @@ caseCards.forEach(card => {
  modalSubtitle.textContent = data.subtitle;
  modalOverview.textContent = data.overview;
  modalOutcome.textContent = data.outcome;
+ modalIcon.innerHTML = data.icon;
+
+ investigationProcess.innerHTML = "";
+ (data.process || defaultProcess).forEach((step, index) => {
+  const tile = document.createElement("div");
+  tile.className = "investigation-step";
+  const number = document.createElement("div");
+  number.className = "step-number";
+  number.textContent = String(index + 1).padStart(2, "0");
+  const heading = document.createElement("strong");
+  heading.textContent = step[0];
+  const detail = document.createElement("span");
+  detail.textContent = step[1];
+  tile.append(number, heading, detail);
+  investigationProcess.appendChild(tile);
+ });
+
+ mitreNote.textContent = data.mitreNote || "";
+ mitreNote.hidden = !data.mitreNote; 
  modalIcon.innerHTML = data.icon;
  modalIcon.style.color = data.color;
  modalIcon.style.background = data.bg;
